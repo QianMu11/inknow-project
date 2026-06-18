@@ -1,4 +1,4 @@
-# 知承 API 清单（桌宠需要对接的接口）
+﻿# 知墨 API 清单（桌宠需要对接的接口）
 
 > 基础 URL：`http://localhost:8080`
 > 认证方式：JWT Bearer Token + X-Tenant-ID 请求头
